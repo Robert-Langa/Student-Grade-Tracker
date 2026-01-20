@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grade Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+<body>
+    <h1>Student Grade Tracker</h1>
+    <form> 
+        <label>Enter Grade: </label>
+        <input type="text" id="grade" />
+    </form>
+    <br>
+    <button onclick="addGrade();">Add Grade</button>
+    <button onclick="removeGrade();" >Remove Grade</button>
+    <button onclick="updateGrade();">Update Grade</button>
+    <button onclick="showSummary();">Show Summary</button>
+
+    <fieldset>
+        <h2>Grades: </h2>
+        <div id="grades"></div>
+        <h2>Summary: </h2>
+        <div id="summary"></div>
+        <h2>Errors: </h2>
+        <div id="errors"></div>
+    </fieldset>    
+
+    <script src="script.js"></script>
+</body>
+</html>

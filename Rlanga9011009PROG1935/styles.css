@@ -1,0 +1,17 @@
+input:focus {
+    width: 10%;
+    box-shadow: 0 0 4px red;
+}
+
+body{
+    background-color:burlywood;
+}
+
+fieldset{
+    width: 80%;
+    min-width: 10%;
+}
+
+
+
+
